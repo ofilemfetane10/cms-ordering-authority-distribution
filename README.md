@@ -65,9 +65,9 @@ Access to healthcare is not only about funding or policy —
 it is about **who is permitted to act**.
 
 When ordering authority is unevenly distributed:
-- Care pathways narrow
-- Service access becomes geographically and structurally constrained
-- Administrative design quietly shapes patient outcomes
+- Care pathways narrow  
+- Service access becomes geographically and structurally constrained  
+- Administrative design quietly shapes patient outcomes  
 
 Understanding these patterns is essential for evaluating equity, efficiency, and resilience in healthcare systems.
 
@@ -82,8 +82,9 @@ Understanding these patterns is essential for evaluating equity, efficiency, and
 
 ## Disclaimer
 
-This project is an **independent analytical study** using publicly available CMS data.  
-It does not evaluate individual providers or make clinical judgments.
+This analysis is based on publicly available CMS Open Data retrieved via the CMS API.  
+The findings reflect **structural patterns observed in the retrieved dataset** and are intended for research and educational purposes.  
+They do not constitute a complete census, clinical evaluation, or assessment of individual providers.
 
 ---
 
@@ -91,4 +92,3 @@ It does not evaluate individual providers or make clinical judgments.
 
 Ofile Seneo Mfetane  
 Business Intelligence & Data Analytics  
-
